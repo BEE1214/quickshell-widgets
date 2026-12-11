@@ -12,7 +12,7 @@ import qs.modules.common
 Singleton {
     id: root
 
-    readonly property string host: Config.options?.bar?.ollama?.host ?? "http://127.0.0.1:11434"
+    readonly property string host: Config.options?.material?.bar?.ollama?.host ?? "http://127.0.0.1:11434"
 
     property bool online: false
     property var models: []

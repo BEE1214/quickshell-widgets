@@ -20,7 +20,7 @@ lists sessions (with what each is doing) and the working subagents.
   - Claude Code: busy `claude -p` sessions with a Hermes process as an ancestor (often started via a wrapper script).
 
 Install like the other iNiR widgets: `HermesSessions.qml` → `services/`,
-`HermesSessionsBar.qml` → `modules/bar/`, register both in the `qmldir` files, add a
+`HermesSessionsBar.qml` → `modules/ii/bar/` (iNiR 3.x; `modules/bar/` before 3.0), register both in the `qmldir` files, add a
 `hermesSessions` component in `BarContent.qml` and `hermesSessions` to `bar.layout.right`.
 The service expects the script at `~/.config/quickshell/hermes-sessions/hermes-status.py`.
 

@@ -10,7 +10,7 @@ Shows Claude subscription limits (5h session, weekly) in Quickshell.
   (copy this folder plus `fetch-usage.py` to `~/.config/quickshell/claude-usage/`).
 - `inir/` – bar chip + hover popup for the iNiR shell:
   - `ClaudeUsage.qml` → `services/` (register in `services/qmldir`: `singleton ClaudeUsage 1.0 ClaudeUsage.qml`)
-  - `ClaudeUsageBar.qml` → `modules/bar/` (register in `modules/bar/qmldir`)
+  - `ClaudeUsageBar.qml` → `modules/ii/bar/` (iNiR 3.x; `modules/bar/` before 3.0) (register in `modules/bar/qmldir`)
   - add a `claudeUsage` component/entry in `BarContent.qml` (like `weather`) and put
     `claudeUsage` in `bar.layout.right` of the config (with `bar.layout.migrated: true`).
 
